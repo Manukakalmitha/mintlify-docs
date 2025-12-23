@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="100" viewBox="0 0 500 100">
+  <defs>
+    <style>
+      .fli-text { fill: #FFFFFF; font-family: 'Arial', sans-serif; font-weight: 700; font-size: 42px; }
+      .desk-text { fill: #FF6347; font-family: 'Arial', sans-serif; font-weight: 700; font-size: 42px; }
+      .docs-text { fill: #FFFFFF; font-family: 'Arial', sans-serif; font-weight: 400; font-size: 42px; }
+    </style>
+  </defs>
+  
+  <!-- Paper plane icon with circle -->
+  <circle cx="50" cy="50" r="35" fill="#1a1a1a"/>
+  <path d="M 30 50 Q 45 35, 65 45 L 55 55 Q 50 52, 45 55 Z" fill="#FF6347"/>
+  <path d="M 35 55 Q 42 48, 50 52 L 48 58 Z" fill="#FF8C00" opacity="0.7"/>
+  
+  <!-- Text -->
+  <text x="100" y="65" class="fli-text">Fli</text>
+  <text x="165" y="65" class="desk-text">DESK</text>
+  <text x="310" y="65" class="docs-text">Docs</text>
+</svg>
